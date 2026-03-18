@@ -1,0 +1,1 @@
+return run ride @n[type=armor_stand, tag=util.entity_pointer.initializing, distance=..1] mount @s

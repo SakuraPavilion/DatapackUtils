@@ -1,0 +1,1 @@
+execute unless function util:has_vehicle run function util:entity_pointer/_internal/discard
