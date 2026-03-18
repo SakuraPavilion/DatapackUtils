@@ -1,12 +1,13 @@
 # 将指定Nbt值与输入值相加
-# Param - inputStorage[String] - 输入NBT存储
-# Param - inputNbtPath[NBTPath] - 输入NBT路径
-# Param - inputScale[Float] - 输入值缩放
-# Param - value[Number(String)] - 参与计算的值
-# Param - valueScale[Float] - 参与值的缩放
-# Param - outputType[Type] - 结果值类型
-# Param - outputScale[Float] - 结果值缩放
-# Param - operatorType[String] - 操作类型
+
+# inputStorage[String] - 输入NBT存储
+# inputNbtPath[NBTPath] - 输入NBT路径
+# inputScale[Float] - 输入值缩放
+# value[Number(String)] - 参与计算的值
+# valueScale[Float] - 参与值的缩放
+# outputType[Type] - 结果值类型
+# outputScale[Float] - 结果值缩放
+# operatorType[String] - 操作类型
 
 $execute unless data storage $(inputStorage) $(inputNbtPath) run return fail
 

@@ -1,9 +1,10 @@
 # 遍历并以指定函数运行
-# Param - nbtStorage[id] - NBT所在命令存储
-# Param - nbtPath[NBTPath] - NBT路径
-# Param - resultExtraPath - 结果额外Nbt路径，可为空字符串，以'.'起始
-# Param - varName[String] - 传参给调用函数的变量名称
-# Param - function[id] - 将要调用的函数
+
+# nbtStorage[id] - NBT所在命令存储
+# nbtPath[NBTPath] - NBT路径
+# resultExtraPath - 结果额外Nbt路径，可为空字符串，以'.'起始
+# varName[String] - 传参给调用函数的变量名称
+# function[id] - 将要调用的函数
 
 $execute unless data storage $(nbtStorage) $(nbtPath) run return fail
 
@@ -36,6 +37,5 @@ scoreboard players add #traversing temp 1
 # 若未超出范围，继续遍历，否则清理
 execute \
     if score #traversing temp >= #traversing/size temp \
-    run return run function skpldputils:nbt/traversal_and_run/clear
-
+    run return run function skpldputils:nbt/traversal_and_run/_internal/clear
 $function skpldputils:nbt/traversal_and_run/traversal_and_run {nbtStorage:"$(nbtStorage)", nbtPath:"$(nbtPath)", resultExtraPath:"$(resultExtraPath)", varName:"$(varName)", function:"$(function)"}
